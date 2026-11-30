@@ -92,3 +92,16 @@ Highlights loss-making sub-categories and presents recommendations based on the 
 This project demonstrates practical business analysis through data preparation, KPI development, profitability analysis, interactive dashboards, and actionable business recommendations.
 
 It showcases the application of Power BI to transform retail data into meaningful business insights.
+
+
+
+## Dashboard Preview
+
+### Sales Overview
+![Sales Overview](Sales%20Overview.png)
+
+### Profitability Analysis
+![Profitability Analysis](Profitability%20Analysis.png)
+
+### Business Insights & Recommendations
+![Business Insights & Recommendations](Business%20Insights%20%26%20Recommendations..png)
